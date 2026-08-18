@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Michaelzhey35 | Official Website</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: #0b0b12;
+      color: white;
+      min-height: 100vh;
+      overflow-x: hidden;
+    }
+
+    .hero {
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 30px 20px;
+      background:
+        radial-gradient(circle at top, #303060 0%, #11111c 40%, #07070c 100%);
+    }
+
+    .container {
+      max-width: 700px;
+      width: 100%;
+    }
+
+    .badge {
+      display: inline-block;
+      padding: 8px 15px;
+      border: 1px solid #7777ff;
+      border-radius: 50px;
+      color: #aaaaff;
+      font-size: 13px;
+      margin-bottom: 20px;
+    }
+
+    h1 {
+      font-size: clamp(42px, 12vw, 80px);
+      margin-bottom: 10px;
+      background: linear-gradient(90deg, #ffffff, #8888ff);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .subtitle {
+      color: #b5b5c5;
+      font-size: 18px;
+      line-height: 1.6;
+      margin-bottom: 30px;
+    }
+
+    .buttons {
+      display: flex;
+      justify-content: center;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .btn {
+      text-decoration: none;
+      color: white;
+      padding: 14px 24px;
+      border-radius: 12px;
+      font-weight: bold;
+      border: 1px solid #5555aa;
+      background: #202044;
+      transition: 0.2s;
+    }
+
+    .btn:hover {
+      transform: translateY(-3px);
+      background: #303066;
+    }
+
+    .btn.primary {
+      background: linear-gradient(135deg, #6c63ff, #9b59ff);
+      border: none;
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 12px;
+      margin-top: 50px;
+    }
+
+    .card {
+      background: rgba(255,255,255,0.06);
+      border: 1px solid rgba(255,255,255,0.1);
+      border-radius: 16px;
+      padding: 20px 10px;
+      backdrop-filter: blur(10px);
+    }
+
+    .card h2 {
+      font-size: 25px;
+      margin-bottom: 5px;
+    }
+
+    .card p {
+      color: #999;
+      font-size: 13px;
+    }
+
+    footer {
+      margin-top: 45px;
+      color: #666;
+      font-size: 13px;
+    }
+
+    @media (max-width: 500px) {
+      .cards {
+        grid-template-columns: 1fr;
+      }
+
+      .card {
+        padding: 18px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <section class="hero">
+    <div class="container">
+
+      <div class="badge">✦ OFFICIAL WEBSITE</div>
+
+      <h1>MICHAELZHEY35</h1>
+
+      <p class="subtitle">
+        Welcome to my first website.<br>
+        A small place on the internet built directly from my phone.
+      </p>
+
+      <div class="buttons">
+        <a class="btn primary" href="https://github.com/" target="_blank">
+          GitHub
+        </a>
+
+        <a class="btn" href="#about">
+          About Me
+        </a>
+      </div>
+
+      <div class="cards" id="about">
+
+        <div class="card">
+          <h2>🎮</h2>
+          <p>Gaming</p>
+        </div>
+
+        <div class="card">
+          <h2>🎨</h2>
+          <p>Creative</p>
+        </div>
+
+        <div class="card">
+          <h2>🚀</h2>
+          <p>Projects</p>
+        </div>
+
+      </div>
+
+      <footer>
+        © 2026 Michaelzhey35 • Made from Android 📱
+      </footer>
+
+    </div>
+  </section>
+
+</body>
+</html>
